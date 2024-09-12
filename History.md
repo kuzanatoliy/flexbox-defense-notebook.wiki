@@ -7,3 +7,5 @@
 [FDN-4: add solutions](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/4)
 
 [FDN-5: update project documentation](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/5)
+
+[FDN-6: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/6)
