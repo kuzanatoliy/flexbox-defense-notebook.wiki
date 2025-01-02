@@ -9,3 +9,5 @@
 [FDN-5: update project documentation](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/5) - Done
 
 [FDN-6: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/6) - Done
+
+[FDN-7: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/11) - Done
