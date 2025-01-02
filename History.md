@@ -10,4 +10,4 @@
 
 [FDN-6: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/6) - Done
 
-[FDN-7: clean up questions repository](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/11) - Done
+[FDN-7: use fixed runner for pipelines](https://github.com/kuzanatoliy/flexbox-defence-notebook/issues/11) - Done
